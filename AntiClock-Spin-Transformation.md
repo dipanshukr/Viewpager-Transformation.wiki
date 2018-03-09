@@ -1,4 +1,4 @@
-AntiClock Spin Transformation
+![AntiClock](https://github.com/dipanshukr/ViewPagerTransformations/blob/master/Extras/AntiClock%20Spin.gif?raw=true)
 
 ```java
 public class AntiClockSpinTransformation implements ViewPager.PageTransformer {
