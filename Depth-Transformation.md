@@ -1,5 +1,4 @@
-<img src="Extras/Depth.gif"/>
-
+![Depth](Extras/Depth.gif)
 ```java
 public class DepthTransformation implements ViewPager.PageTransformer{
     @Override
