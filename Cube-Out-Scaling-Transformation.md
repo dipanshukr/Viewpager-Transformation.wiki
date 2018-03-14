@@ -1,5 +1,4 @@
-Cube Out Scaling Transformation
-
+![Cube Out Scaling](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Cube%20Out%20Scaling.gif)
 ```java
 public class CubeOutScalingTransformation implements ViewPager.PageTransformer{
     @Override
