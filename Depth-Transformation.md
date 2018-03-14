@@ -1,4 +1,4 @@
-![Depth](https://github.com/dipanshukr/ViewPagerTransformations/blob/master/Extras/Depth.gif?raw=true)
+![Depth](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Depth.gif)
 
 ```java
 public class DepthTransformation implements ViewPager.PageTransformer{
