@@ -1,5 +1,4 @@
-Fidget Spin Transformation
-
+![Fidget Spin](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Fidget%20Spin.gif)
 ```java
 public class FidgetSpinTransformation implements ViewPager.PageTransformer {
     @Override
