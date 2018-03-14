@@ -1,4 +1,4 @@
-Clock Spin Transformation
+![Clock Spin](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Clock%20Spin.gif)
 
 ```java
 public class Clock_SpinTransformation implements ViewPager.PageTransformer {
