@@ -1,5 +1,8 @@
-![Depth](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Depth.gif)
+Hello guys here i will tell you how you can apply Depth Tansformation on Viewpager
 
+![Depth](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Depth.gif)
+ 
+First you have to implement **ViewPager.PageTransformer** in your class then check for position value, if **position < -1** or **position > 1** then set **Alpha** to 0 otherwise for **position <= 0** you code for page which is currently visible to you and for **position <= 1** you code for the page which is going to be visible to you.
 ```java
 public class DepthTransformation implements ViewPager.PageTransformer{
     @Override
@@ -33,4 +36,12 @@ public class DepthTransformation implements ViewPager.PageTransformer{
 
     }
 }
+```
+Now creating object of your transformation class
+```java
+DepthTransformation depthTransformation = new DepthTransformation();
+```
+After doing this you just set your transformation to view pager
+```java
+ViewPager viewPager.setPageTransformer(true, DepthTransformation);
 ```
