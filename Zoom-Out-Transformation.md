@@ -1,5 +1,4 @@
-Zoom Out Transformation
-
+![Zoom Out](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Zoom%20Out.gif)
 ```java
 public class ZoomOutTransformation implements ViewPager.PageTransformer {
 
