@@ -1,5 +1,4 @@
-Fan Transformation
-
+![Fan](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Fan.gif)
 ```java
 public class FanTransformation implements ViewPager.PageTransformer{
     @Override
