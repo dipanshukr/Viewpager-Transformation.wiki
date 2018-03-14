@@ -1,5 +1,8 @@
+Hello guys here i will tell you how you can apply Clock Spin Transformation on Viewpager.
+
 ![Clock Spin](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Clock%20Spin.gif)
 
+First you have to implement **ViewPager.PageTransformer** in your class then check for position value, if **position < -1** or **position > 1** then set **Alpha** to 0 otherwise for **position <= 0** you code for page which is currently visible to you and for **position <= 1** you code for the page which is going to be visible to you.
 ```java
 public class Clock_SpinTransformation implements ViewPager.PageTransformer {
     @Override
@@ -40,4 +43,12 @@ public class Clock_SpinTransformation implements ViewPager.PageTransformer {
 
     }
 }
+```
+Now creating object of your transformation class
+```java
+Clock_SpinTransformation clockSpinTransformation = new Clock_SpinTransformation();
+```
+After doing this you just set your transformation to view pager
+```java
+ViewPager viewPager.setPageTransformer(true, clockSpinTransformation);
 ```
