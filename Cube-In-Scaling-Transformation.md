@@ -1,5 +1,4 @@
-Cube In Scaling Transformation
-
+![Cube In Scaling](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Cube%20In%20Scaling.gif)
 ```java
 public class CubeInScalingTransformation implements ViewPager.PageTransformer {
     @Override
