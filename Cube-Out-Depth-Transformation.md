@@ -1,5 +1,4 @@
-Cube Out Depth Transformation
-
+![Cube Out Depth](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Cube%20Out%20Depth.gif)
 ```java
 public class CubeOutDepthTransformation implements ViewPager.PageTransformer {
     @Override
