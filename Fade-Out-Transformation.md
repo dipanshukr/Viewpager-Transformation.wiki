@@ -1,5 +1,4 @@
-Fade Out Transformation
-
+![Fade Out](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Fade%20Out.gif)
 ```java
 public class FadeOutTransformation implements ViewPager.PageTransformer{
     @Override
