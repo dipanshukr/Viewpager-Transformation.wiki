@@ -1,5 +1,4 @@
-Pop Transformation
-
+![Pop](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Pop.gif)
 ```java
 public class PopTransformation implements ViewPager.PageTransformer {
     @Override
