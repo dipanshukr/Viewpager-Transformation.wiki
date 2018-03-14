@@ -1,5 +1,4 @@
-Gate Transformation
-
+![Gate](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Gate.gif)
 ```java
 public class GateTransformation implements ViewPager.PageTransformer{
 
