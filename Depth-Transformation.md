@@ -1,4 +1,4 @@
-Hello guys here i will tell you how you can apply Depth Tansformation on Viewpager
+Hello guys here i will tell you how you can apply Depth Transformation on Viewpager
 
 ![Depth](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Depth.gif)
  
