@@ -1,5 +1,4 @@
-Hinge Transformation
-
+![Hinge](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Hinge.gif)
 ```java
 public class HingeTransformation implements ViewPager.PageTransformer{
     @Override
