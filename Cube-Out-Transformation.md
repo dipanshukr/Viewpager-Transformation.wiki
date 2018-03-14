@@ -1,5 +1,4 @@
-Cube Out Transformation
-
+![Cube Out](https://github.com/dipanshukr/Viewpager-Transformation/blob/master/Extras/Cube%20Out.gif)
 ```java
 public class CubeOutRotationTransformation implements ViewPager.PageTransformer {
     @Override
